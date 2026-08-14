@@ -1,0 +1,21 @@
+filename,version,is_saturated,center_model,fwhm_L,pos_L,fwhm_C,pos_C,fwhm_R,pos_R
+10.3.png,v12,False,Singlet (Lorentz),46.53,93.55,45.34,464.73,39.62,832.99
+11.3.png,v12,False,Doublet (Lorentz),39.43,104.03,45.46,475.39,38.67,844.29
+13.3.png,v12,False,Doublet (Lorentz),44.46,109.15,45.3,479.83,45.52,850.63
+14.3.png,v12,False,Doublet (Lorentz),43.31,105.9,43.28,478.36,35.5,848.36
+15.3.png,v12,False,Singlet (Lorentz),33.99,259.3,41.49,473.79,32.12,688.93
+16.3.png,v12,False,Doublet (Lorentz),38.68,91.8,42.79,464.53,37.69,836.46
+17.3.png,v12,False,Doublet (Lorentz),37.77,105.8,45.51,477.15,41.14,848.64
+18.3.png,v12,False,Doublet (Lorentz),35.37,99.82,36.2,471.69,38.96,842.73
+19.3.png,v12,False,Doublet (Lorentz),42.23,66.18,53.14,437.29,43.5,808.33
+20.3.png,v12,False,Doublet (Lorentz),43.44,115.25,50.29,483.77,48.98,853.54
+21.3.png,v12,False,Doublet (Lorentz),51.26,81.46,54.9,453.21,46.07,825.17
+23.3.png,v12,False,Singlet (Lorentz),38.95,76.75,56.32,448.37,38.8,819.87
+24.3.png,v12,False,Singlet (Lorentz),43.88,126.62,61.54,440.93,43.4,753.9
+25.3.png,v12,False,Doublet (Lorentz),41.11,114.07,53.57,433.01,38.75,750.03
+26.3.png,v12,False,Doublet (Lorentz),35.07,124.4,39.43,442.9,35.36,758.22
+28.3.png,v12,False,Doublet (Lorentz),40.93,129.9,51.49,448.45,39.71,763.87
+31.3.png,v12,False,Doublet (Lorentz),36.04,120.01,48.17,437.25,36.73,753.34
+32.3.png,v12,False,Singlet (Lorentz),90.0,256.67,60.09,444.9,98.35,634.41
+33.3.png,v12,False,Singlet (Lorentz),56.49,246.17,47.69,437.87,48.93,631.61
+35.3.png,v12,False,Singlet (Lorentz),86.53,260.96,57.81,444.41,83.0,625.57
