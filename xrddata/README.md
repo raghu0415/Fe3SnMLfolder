@@ -1,9 +1,27 @@
 ### 📂 Origin Graph Plots: XRD FWHM Peak Identification
 
-**Note on File Naming & Iteration Mapping**
-The Origin files containing the X-Ray Diffraction (XRD) Full Width at Half Maximum (FWHM) data do not use standard sequential numbering (1, 2, 3...). Instead, the numerical identifiers in the file names are offset by **0.7**. 
+Each file contains the XRD scan and FWHM peak fit for one growth. The file name is
+the sample number used in the dataset and the RHEED images. For example, `11.opju`
+holds the XRD data for sample 11 (RHEED images `11.1.png` and `11.3.png`).
 
-**Example Mapping:**
-* An XRD file labeled **`5.4`** corresponds directly to the **11th** growth iteration. 
+| File | Sample |
+|---|---|
+| `11.opju` | 11 |
+| `13.opju` | 13 |
+| `14.opju` | 14 |
+| `15.opju` | 15 |
+| `16.opju` | 16 |
+| `18.opju` | 18 |
+| `19.opju` | 19 |
+| `20.opju` | 20 |
+| `21.opju` | 21 |
+| `23.opju` | 23 |
+| `24.opju` | 24 |
+| `25.opju` | 25 |
+| `26.opju` | 26 |
+| `28.opju` | 28 |
+| `31.opju` | 31 |
+| `32.opju` | 32 |
 
-Please keep this offset in mind when aligning the Origin plot data with the corresponding growth iterations in the dataset with the RHEED images.
+The fitted FWHM values used in the model are in the `xrd` column of
+`fe3snmlodels/data/processed/active_learning_data.csv`.
